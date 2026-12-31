@@ -12,7 +12,7 @@ body {
     align-items: center;
     padding: 24px 12px;
     background: #eef2f7;
-    color: #1c2b4a;
+    color: #010418;
     font-family: Arial, sans-serif;
 }
 
@@ -29,18 +29,19 @@ body {
     width: fit-content;
     margin: -18px auto 20px;
     padding: 6px 16px;
-    border: 2px solid #2b4c8c;
+    border: 1px solid #2b4c8c;
     border-radius: 6px;
     background: #010418;
-    color: White;
     font-size: 20px;
+    color: #ffffff
 }
 
 .card {
-    border: 2px solid #2b4c8c;
+    border: 1px solid #2b4c8c;
     border-radius: 10px;
     padding: 16px;
     text-align: center;
+    background: #ffffff;
 }
 
 .photo {
@@ -48,22 +49,23 @@ body {
     height: 110px;
     margin: 0 auto 12px;
     border: 2px solid #2b4c8c;
-    border-radius: 12px;
+    border-radius: 15px;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 .name, .about-title {
-    border: 2px solid #2b4c8c;
+    
     border-radius: 8px;
     padding: 6px 16px;
 }
 
 .name {
-    width: fit-content;
-    margin: 0 auto 14px;
+    margin: 0 0 14px;
     font-size: 22px;
+    background: #010418;
+    color: #ffffff;
 }
 
 .details {
@@ -74,6 +76,7 @@ body {
 }
 
 .about-title {
+    background: #8ab3ca;
     margin: 12px 0 8px;
     font-size: 18px;
 }
